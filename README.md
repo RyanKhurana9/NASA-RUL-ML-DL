@@ -1,2 +1,0 @@
-# NASA-RUL-ML-DL
-
